@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DontStayHere - A minimalist stubborn human experience. How long can you stay?">
+    <meta name="keywords" content="stubborn, human, experience, minimalist, game, interactive">
+    <meta name="author" content="Alex (OnlyTechUncle)">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:title" content="DontStayHere">
+    <meta property="og:description" content="A minimalist stubborn human experience. How long can you stay?">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="DontStayHere">
+    <meta name="twitter:description" content="A minimalist stubborn human experience. How long can you stay?">
+    <title>DontStayHere</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "DontStayHere",
+      "description": "A minimalist stubborn human experience web application",
+      "author": {
+        "@type": "Person",
+        "name": "Alex (OnlyTechUncle)",
+        "sameAs": ["https://tiktok.com/@onlytechuncle"]
+      },
+      "applicationCategory": "Entertainment",
+      "operatingSystem": "Web Browser"
+    }
+    </script>
+</head>
+<body>
+    <div class="cursor" id="cursor"></div>
+    <button id="theme-btn" class="theme-btn" aria-label="Change theme">Dark</button>
+    <div id="text-display" role="status" aria-live="polite" aria-label="Current message"></div>
+    <div id="badge-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+        <div class="modal-content">
+            <h2 id="modal-title">LEVEL REACHED</h2>
+            <p id="modal-desc">You stayed!</p>
+            <button id="close-modal" aria-label="Close dialog">Continue</button>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('mousemove', function(e) {
+        var cursor = document.getElementById('cursor');
+        if (cursor) {
+          cursor.style.left = e.clientX + 'px';
+          cursor.style.top = e.clientY + 'px';
+        }
+      });
+    </script>
+</body>
+</html>
